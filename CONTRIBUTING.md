@@ -116,12 +116,12 @@ a wiki certifies only files beside or below itself, never above.
 
 [`SPEC.md`](SPEC.md) is **normative**. [`SPEC.doc.html`](SPEC.doc.html) is the
 specification carried in the format's own body, so that the format's own reader can navigate
-and verify it (currently the v0.4 text in-band; the re-fold to the current text ships separately).
+and verify it.
 
-They are kept consistent by hand. **A change to one is a change to both** — and the
+The maker builds the second from the first. **A change to one is a change to both** — and the
 `SPEC.doc.html` half is a witnessed-document change, so it follows section 4. A pull-worthy
 report of a spec defect should say which sentence, in `SPEC.md` terms; both copies move
-together. That hand-lockstep is now **checked rather than trusted**: the release battery
+together. That lockstep is **checked rather than trusted**: the release battery
 runs a lab-side equality gate — not part of this bundle — that reduces both carriers to
 their normative text, aligns them by heading, and refuses the release if any section's
 words diverge.

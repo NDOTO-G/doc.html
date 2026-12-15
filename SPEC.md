@@ -1710,7 +1710,7 @@ extension MUST satisfy that extension's rows.
   either witness grammar (§6.7), the same discipline the id production already holds itself to
   (V42). A Core reader classifies a tail article's witness by grammar
   and recomputes only the consecrated epoch; it is not required to enforce writing-room ordering —
-  that is the Append seam named explicitly in §5.3b. Rows V1, V1T, V2–V12, V17–V31, V33–V49. v0.4
+  that is the Append seam named explicitly in §5.3b. Rows V1, V1T, V2–V12, V17–V27, V29–V31, V33–V51. v0.4
   added no Core conformance requirement; **v0.5 does** — rows V33–V42 are the one-grammar
   recension — and **so does this recension**: rows V43–V46 close the four public issues #5–#8,
   each a Core change with the version boundary §14 states. A Core reader gates a
@@ -1811,7 +1811,7 @@ An implementation is done when, at its declared profile, all REQUIRED boxes chec
 - [ ] **(REQUIRED)** Makes every case-insensitive comparison over document bytes ASCII-only and
       length-preserving — including any fold whose resulting index is used against the unfolded
       text's offsets (§6.4, §12). Passes V46.
-- [ ] **(REQUIRED)** Passes Validation Matrix rows V1, V1T, V2–V12, V17–V27, V33–V49.
+- [ ] **(REQUIRED)** Passes Validation Matrix rows V1, V1T, V2–V12, V17–V27, V29–V31, V33–V51.
 - [ ] **(REQUIRED)** Requires no server, JS, network, or tooling to read (Tier 0).
 - [ ] *(RECOMMENDED — Append)* Resolves `data-supersedes`; enforces writing-room ordering;
       re-confirms append-only. Passes V13–V16.
@@ -1819,13 +1819,6 @@ An implementation is done when, at its declared profile, all REQUIRED boxes chec
       canonical serialization of §9.2a; deterministic rebuild is byte-identical. Passes V28.
 - [ ] *(RECOMMENDED — Producer)* A producer that folds performs the fold motion (§8.4) totally
       and fail-closed. Passes V32.
-
-> `TODO(recension)` — the roll-up row box above omits **V29, V30, V31**: three **Core** rows added
-> by an earlier recension (they are in §10, and in §11.1's Core roster) that were never entered
-> into any Definition-of-Done box. The one-grammar recension records the gap rather than closing
-> it silently: closing it is a one-line edit to that row list, but it is outside this recension's
-> contract and MUST be ruled before this checklist is used as a standalone conformance gate.
-> Until then, §11.1's roster — not this checklist — is the authoritative Core row list.
 
 ### 11.3 Hardening the spec (how to drill it down)
 
@@ -2446,7 +2439,7 @@ that shape; the fix is a separate ruling.
 
 ## 14. Versioning policy
 
-This document specifies **version 0.5** of the doc.html format.
+This document specifies **version 0.6** of the doc.html format.
 
 **What v0.4 was.** v0.4 was additive over v0.3: it defined the fold motion (§8.4), the gist
 link-text form and the §5.4 disclosure, the recency-window reading posture (§7.1), and matrix
