@@ -12,6 +12,36 @@ path breaks every link that pointed at it.
 
 ---
 
+## v0.7.2 — 2026-12-15
+
+**The spec page catches up, and the Core row lists are corrected.** `SPEC.doc.html` now carries
+the current format v0.6 text; it had stayed at v0.4 through bundles v0.6.0 to v0.7.1. `SPEC.md`
+has four small corrections. The format version stays v0.6: no rule, validation-matrix row, or reader changed, so
+no document's verdict moves. No shipped path moves.
+
+**If you built a reader from the §11.2 checklist, check these five Core rows:** V29, V30, V31, V50
+and V51. The checklist's row list left them out, although the §10 matrix marks them Core.
+
+**Corrected in `SPEC.md`:**
+
+- §14 opened by saying the document specifies version 0.5. It now says 0.6, as the Status line and
+  §14's own ruling do.
+- The Core row lists in §11.1 and §11.2 stopped at V49. They now run to V51.
+- §11.2 now includes V29, V30 and V31. The note that disclosed their absence is removed.
+- §11.1 no longer lists V28, which the matrix marks as a Producer row.
+
+Both lists now equal the set of rows the §10 matrix marks Core.
+
+**Changed in `SPEC.doc.html`:** the text of all 14 sections matches `SPEC.md`. Section ids are
+unchanged, so existing links still work. The manifest summaries are rewritten to say what each
+section answers, wide tables scroll within the page on narrow screens, and the footer names the
+format version.
+
+**Known-stale, carried forward:** `documents/evidence.doc.html`'s provenance index still names
+`seal-readers-20260722-r2` as the current reader seal.
+
+---
+
 ## v0.7.1 — 2026-08-26
 
 **The wiki companions join the ruled grammar.** `tools/verify_wiki.py` and `verify_wiki.mjs`
